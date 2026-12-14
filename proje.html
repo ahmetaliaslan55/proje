@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="tr" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Samsun'un İlçeleri</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-black">
+
+    
+  <nav class="navbar navbar-expand-lg bg-black border-bottom border-danger border-3 sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-white" href="#">Sam<span class="text-danger">sun</span></a>
+      <form class="d-flex col mx-2" role="search" onsubmit="return false">
+        <input id="ara" class="form-control form-control-sm" type="search" placeholder="İlçe ara…" aria-label="Ara" autocomplete="off">
+      </form>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menü">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="#merkez">Merkez İlçeler</a></li>
+          <li class="nav-item"><a class="nav-link" href="#diger">Diğer İlçeler</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sss">Kısaca Samsun</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <header class="text-bg-danger py-5 text-center">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Samsun'un 17 İlçesi</h1>
+      <p class="lead mb-0">Karadeniz'in kapısı Samsun'da denizden ovaya, tarihten yaylaya keşfedilecek çok yer var.</p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <div id="yok" class="alert alert-warning d-none">Aradığınız ilçe bulunamadı. Başka bir isim deneyin.</div>
+
+    
+    <section id="merkez" class="mb-5">
+      <h2 class="border-bottom border-danger pb-2 mb-4">Merkez (Büyükşehir) İlçeleri</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+        <div class="col" data-ad="Atakum">
+          <div class="card h-100 border-danger">
+            <div class="ratio ratio-16x9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs1Juf0yaFwHV7b0z_dAZ84SFU-dJ-UfE-ABVzC1Hj_A&s=10" class="card-img-top object-fit-cover" alt="Atakum"></div>
+            <div class="card-body">
+              <h5 class="card-title">Atakum</h5>
+              <p class="card-text">Uzun sahil şeridi, bisiklet yolu, kafeleri ve üniversitesiyle şehrin en canlı ilçesi.</p>
+              <p class="card-text"><small class="text-danger">Görülecek yer: Atakum Sahil Şeridi</small></p>
+              <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#detay"
+                data-bs-ad="Atakum" data-bs-grup="Merkez (Büyükşehir) ilçesi" data-bs-yer="Atakum Sahil Şeridi" data-bs-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs1Juf0yaFwHV7b0z_dAZ84SFU-dJ-UfE-ABVzC1Hj_A&s=10"
+                data-bs-metin="Samsun'un batısında, deniz kıyısı boyunca uzanan Atakum; sahil yürüyüş ve bisiklet yolları, kafeleri ve çok sayıda öğrencisiyle şehrin en hareketli ilçelerinden biridir. Ondokuz Mayıs Üniversitesi bu ilçededir. Özellikle yaz aylarında denizi ve sahil şeridi için çok ziyaretçi çeker.">İncele</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col" data-ad="İlkadım">
+          <div class="card h-100 border-danger">
+            <div class="ratio ratio-16x9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsWSyCI2cI8V1n_RqtK4cnzJ4ZzE9BTk0ghe0hBoqhXQ&s=10" class="card-img-top object-fit-cover" alt="İlkadım"></div>
+            <div class="card-body">
+              <h5 class="card-title">İlkadım</h5>
+              <p class="card-text">Şehrin kalbi. Cumhuriyet Meydanı, müzeler ve Atatürk'ün 19 Mayıs 1919'da çıktığı yer burası.</p>
+              <p class="card-text"><small class="text-danger">Görülecek yer: Onur Anıtı ve Bandırma Vapuru Müzesi</small></p>
+              <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#detay"
+                data-bs-ad="İlkadım" data-bs-grup="Merkez (Büyükşehir) ilçesi" data-bs-yer="Onur Anıtı ve Bandırma Vapuru Müzesi" data-bs-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsWSyCI2cI8V1n_RqtK4cnzJ4ZzE9BTk0ghe0hBoqhXQ&s=10"
+                data-bs-metin="İlkadım, Samsun'un merkezi ve tarihi kalbidir. Cumhuriyet Meydanı'ndaki Onur Anıtı ve Bandırma Vapuru Müzesi burada yer alır. Atatürk, 19 Mayıs 1919'da Samsun'a çıkarak Millî Mücadele'yi başlatmıştır.">İncele</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col" data-ad="Canik">
+          <div class="card h-100 border-danger">
+            <div class="ratio ratio-16x9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo88Q-xTKGqW64X0pNehV46SEySe7iUWTGUzP23Suxhg&s=10" class="card-img-top object-fit-cover" alt="Canik"></div>
+            <div class="card-body">
+              <h5 class="card-title">Canik</h5>
+              <p class="card-text">Yeşil tepeleri ve şehre bakan manzaralarıyla bilinen, tarihi dokusu güçlü ilçe.</p>
+              <p class="card-text"><small class="text-danger">Görülecek yer: Şehre bakan Canik tepeleri</small></p>
+              <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#detay"
+                data-bs-ad="Canik" data-bs-grup="Merkez (Büyükşehir) ilçesi" data-bs-yer="Şehre bakan Canik tepeleri" data-bs-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo88Q-xTKGqW64X0pNehV46SEySe7iUWTGUzP23Suxhg&s=10"
+                data-bs-metin="Şehrin güneyinde yükselen Canik, tepelerinden şehre ve denize bakan manzaraları ve yeşil mahalleleriyle bilinir. Tarihi dokusu güçlü olan ilçe, merkez ilçelerin sakin ve yeşil köşelerinden biridir.">İncele</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col" data-ad="Tekkeköy">
+          <div class="card h-100 border-danger">
+            <div class="ratio ratio-16x9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2t7JeNWQeydTtclwi4DU6Xt7ZDvd0W-bS1YVv-8NAbw&s=10" class="card-img-top object-fit-cover" alt="Tekkeköy"></div>
+            <div class="card-body">
+              <h5 class="card-title">Tekkeköy</h5>
+              <p class="card-text">Tekkeköy Mağaraları gibi tarihi alanlara ve doğal güzelliklere sahip, doğuya açılan kapı.</p>
+              <p class="card-text"><small class="text-danger">Görülecek yer: Tekkeköy Mağaraları</small></p>
+              <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#detay"
+                data-bs-ad="Tekkeköy" data-bs-grup="Merkez (Büyükşehir) ilçesi" data-bs-yer="Tekkeköy Mağaraları" data-bs-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2t7JeNWQeydTtclwi4DU6Xt7ZDvd0W-bS1YVv-8NAbw&s=10"
+                data-bs-metin="Tekkeköy, Samsun'un doğusunda yer alır ve Tekkeköy Mağaraları ile tanınır. Mağaralar, bölgenin çok eski çağlardan beri yerleşim gördüğünü gösteren önemli tarihi alanlardır. İlçe doğal güzellikleriyle de dikkat çeker.">İncele</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    
+    <section id="diger" class="mb-5">
+      <h2 class="border-bottom border-danger pb-2 mb-4">Diğer İlçeler</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+        <div class="col" data-ad="Bafra">
+          <div class="card h-100 border-danger">
+            <div class="ratio ratio-16x9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIOhPsvzfVvGeJgcLW0OE-YjoYo1hyEBe80v7I52_Bng&s=10" class="card-img-top object-fit-cover" alt="Bafra"></div>
+            <div class="card-body">
+              <h5 class="card-title">Bafra</h5>
+              <p class="card-text">Kızılırmak Deltası ve kuş cenneti ile verimli ovasıyla ünlü.</p>
+              <p class="card-text"><small class="text-danger">Görülecek yer: Kızılırmak Deltası Kuş Cenneti</small></p>
+              <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#detay"
+                data-bs-ad="Bafra" data-bs-grup="Diğer ilçe" data-bs-yer="Kızılırmak Deltası Kuş Cenneti" data-bs-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIOhPsvzfVvGeJgcLW0OE-YjoYo1hyEBe80v7I52_Bng&s=10"
+                data-bs-metin="Bafra, Kızılırmak Deltası'nın içinde yer alır. Delta ve çevresindeki göller, birçok kuş türüne ev sahipliği yaptığı için kuş gözlemcilerinin gözdesidir. Verimli ovası ve tarımı ile Bafra pidesi de ilçenin tanınmış değerlerindendir.">İncele</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col" data-ad="Çarşamba">
+          <div class="card h-100 border-danger">
+            <div class="ratio ratio-16x9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeIhLxvfrmNVyhgwQiO18vS2JBtNVlhaueByNQeU-hiQ&s=10" class="card-img-top object-fit-cover" alt="Çarşamba"></div>
+            <div class="card-body">
+              <h5 class="card-title">Çarşamba</h5>
+              <p class="card-text">Yeşilırmak Deltası'nın verimli topraklarında tarım ve sulak alanlarıyla öne çıkar.</p>
+              <p class="card-text"><small class="text-danger">Görülecek yer: Yeşilırmak Deltası</small></p>
+              <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#detay"
+                data-bs-ad="Çarşamba" data-bs-grup="Diğer ilçe" data-bs-yer="Yeşilırmak Deltası" data-bs-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeIhLxvfrmNVyhgwQiO18vS2JBtNVlhaueByNQeU-hiQ&s=10"
+                data-bs-metin="Çarşamba, Yeşilırmak Deltası'nın verimli topraklarında kurulmuştur. Tarımı, sulak alanları ve doğasıyla öne çıkar. Samsun-Çarşamba Havalimanı da bu ilçenin sınırları içindedir.">İncele</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col" data-ad="Terme">
+          <div class="card h-100 border-danger">
+            <div class="ratio ratio-16x9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW7emIT21ATEFlcnA2Ws6xAHkzTRhiGmUc6hsHcnVKmA&s=10" class="card-img-top object-fit-cover" alt="Terme"></div>
+            <div class="card-body">
+              <h5 class="card-title">Terme</h5>
+              <p class="card-text">Karadeniz kıyısı, verimli ovası ve Terme Çayı ile tanınır.</p>
+              <p class="card-text"><small class="text-danger">Görülecek yer: Terme Çayı ve sahili</small></p>
+              <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#detay"
+                data-bs-ad="Terme" data-bs-grup="Diğer ilçe" data-bs-yer="Terme Çayı ve sahili" data-bs-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW7emIT21ATEFlcnA2Ws6xAHkzTRhiGmUc6hsHcnVKmA&s=10"
+                data-bs-metin="Terme, adını Terme Çayı'ndan alır. Karadeniz kıyısı ve verimli ovasıyla bilinir. Antik çağda Amazonların başkenti Themiskyra'nın bu çevrede olduğu anlatılır.">İncele</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col" data-ad="Vezirköprü">
+          <div class="card h-100 border-danger">
+            <div class="ratio ratio-16x9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD8rolB7-y-LD8nFytLZCU3NQwaemlx2h2xAyLK5beyQ&s=10" class="card-img-top object-fit-cover" alt="Vezirköprü"></div>
+            <div class="card-body">
+              <h5 class="card-title">Vezirköprü</h5>
+              <p class="card-text">Adını tarihi Vezir Köprüsü'nden alan, tarım ve doğa turizmiyle bilinen ilçe.</p>
+              <p class="card-text"><small class="text-danger">Görülecek yer: Tarihi Vezir Köprüsü</small></p>
+              <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#detay"
+                data-bs-ad="Vezirköprü" data-bs-grup="Diğer ilçe" data-bs-yer="Tarihi Vezir Köprüsü" data-bs-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD8rolB7-y-LD8nFytLZCU3NQwaemlx2h2xAyLK5beyQ&s=10"
+                data-bs-metin="Vezirköprü'nün adı, tarihi Vezir Köprüsü'nden gelir. Samsun'un iç kesiminde yer alan ilçe, tarım ve doğa turizmiyle bilinir.">İncele</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col" data-ad="Havza">
+          <div class="card h-100 border-danger">
+            <div class="ratio ratio-16x9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGTbCVNae-ZKQLyUNhUYai2haeOekv7QAbWybOKRsXBQ&s=10" class="card-img-top object-fit-cover" alt="Havza"></div>
+            <div class="card-body">
+              <h5 class="card-title">Havza</h5>
+              <p class="card-text">Kaplıca ve şifalı suları ile Atatürk'ün Havza Genelgesi'nin ilan edildiği yer.</p>
+              <p class="card-text"><small class="text-danger">Görülecek yer: Havza Kaplıcaları ve Atatürk Evi</small></p>
+              <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#detay"
+                data-bs-ad="Havza" data-bs-grup="Diğer ilçe" data-bs-yer="Havza Kaplıcaları ve Atatürk Evi" data-bs-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGTbCVNae-ZKQLyUNhUYai2haeOekv7QAbWybOKRsXBQ&s=10"
+                data-bs-metin="Havza, kaplıcaları ve şifalı suları ile ünlüdür. Atatürk Mayıs 1919'da Havza'da bulunmuş ve burada Havza Genelgesi'ni yayımlamıştır. Bu yüzden ilçe, Millî Mücadele tarihinde önemli bir yere sahiptir.">İncele</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col" data-ad="Alaçam">
+          <div class="card h-100 border-danger">
+            <div class="ratio ratio-16x9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMrwSgvmL4bs9zRGpPre7ZG2QHhoDT4zCtb2JatWpvjA&s=10" class="card-img-top object-fit-cover" alt="Alaçam"></div>
+            <div class="card-body">
+              <h5 class="card-title">Alaçam</h5>
+              <p class="card-text">Temiz kumsalları ve sakin kıyı hayatı ile batıdaki huzurlu ilçe.</p>
+              <p class="card-text"><small class="text-danger">Görülecek yer: Alaçam Sahili</small></p>
+              <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#detay"
+                data-bs-ad="Alaçam" data-bs-grup="Diğer ilçe" data-bs-yer="Alaçam Sahili" data-bs-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMrwSgvmL4bs9zRGpPre7ZG2QHhoDT4zCtb2JatWpvjA&s=10"
+                data-bs-metin="Alaçam, Samsun'un batısında Karadeniz kıyısında yer alır. Sakin sahilleri ve doğasıyla huzurlu bir tatil için uygun bir ilçedir.">İncele</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col" data-ad="Ladik">
+          <div class="card h-100 border-danger">
+            <div class="ratio ratio-16x9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBcT50jCr8lcBMu5FmgomX6-p16QoDmaCp5gy_KIIYvQ&s=10" class="card-img-top object-fit-cover" alt="Ladik"></div>
+            <div class="card-body">
+              <h5 class="card-title">Ladik</h5>
+              <p class="card-text">Ladik Gölü ve doğa yürüyüşleriyle iç kesimin dinlendirici köşesi.</p>
+              <p class="card-text"><small class="text-danger">Görülecek yer: Ladik Gölü</small></p>
+              <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#detay"
+                data-bs-ad="Ladik" data-bs-grup="Diğer ilçe" data-bs-yer="Ladik Gölü" data-bs-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBcT50jCr8lcBMu5FmgomX6-p16QoDmaCp5gy_KIIYvQ&s=10"
+                data-bs-metin="Ladik, Ladik Gölü ile tanınır. Göl çevresi doğa yürüyüşü ve piknik için güzel bir yerdir. İlçe Samsun'un iç kesiminin dinlendirici köşelerindendir.">İncele</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col" data-ad="Kavak">
+          <div class="card h-100 border-danger">
+            <div class="ratio ratio-16x9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyEA44_u3GS0sdAoDGgm42en_MU9O8RMdLA9TI_jnjTw&s=10" class="card-img-top object-fit-cover" alt="Kavak"></div>
+            <div class="card-body">
+              <h5 class="card-title">Kavak</h5>
+              <p class="card-text">Yeşil dağları ve tarım alanlarıyla Samsun'un iç bölgesinde yer alır.</p>
+              <p class="card-text"><small class="text-danger">Görülecek yer: Kavak'ın yeşil dağları</small></p>
+              <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#detay"
+                data-bs-ad="Kavak" data-bs-grup="Diğer ilçe" data-bs-yer="Kavak'ın yeşil dağları" data-bs-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyEA44_u3GS0sdAoDGgm42en_MU9O8RMdLA9TI_jnjTw&s=10"
+                data-bs-metin="Kavak, yeşil dağları ve tarım alanlarıyla Samsun'un iç bölgesinde yer alır. Sakin yapısı ve doğal çevresi ile bilinir.">İncele</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col" data-ad="Asarcık">
+          <div class="card h-100 border-danger">
+            <div class="ratio ratio-16x9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRiqliMo0oKM1jbg6eDTqNAPmlnmwGntiT3BdQxgIFzg&s=10" class="card-img-top object-fit-cover" alt="Asarcık"></div>
+            <div class="card-body">
+              <h5 class="card-title">Asarcık</h5>
+              <p class="card-text">Küçük ve sakin ilçe; yaylaları ve doğa turizmi için uygun.</p>
+              <p class="card-text"><small class="text-danger">Görülecek yer: Asarcık yaylaları</small></p>
+              <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#detay"
+                data-bs-ad="Asarcık" data-bs-grup="Diğer ilçe" data-bs-yer="Asarcık yaylaları" data-bs-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRiqliMo0oKM1jbg6eDTqNAPmlnmwGntiT3BdQxgIFzg&s=10"
+                data-bs-metin="Asarcık, Samsun'un küçük ve sakin ilçelerinden biridir. Yaylaları ve doğal çevresi ile doğa turizmi için uygun bir yerdir.">İncele</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col" data-ad="Ayvacık">
+          <div class="card h-100 border-danger">
+            <div class="ratio ratio-16x9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJB7f5_OMF5WCCIUP28kbRE33S0XLhWOYRbA2YNdEsxw&s=10" class="card-img-top object-fit-cover" alt="Ayvacık"></div>
+            <div class="card-body">
+              <h5 class="card-title">Ayvacık</h5>
+              <p class="card-text">Doğal çevresi ve tarımıyla bilinen küçük bir ilçe.</p>
+              <p class="card-text"><small class="text-danger">Görülecek yer: Ayvacık doğası</small></p>
+              <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#detay"
+                data-bs-ad="Ayvacık" data-bs-grup="Diğer ilçe" data-bs-yer="Ayvacık doğası" data-bs-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJB7f5_OMF5WCCIUP28kbRE33S0XLhWOYRbA2YNdEsxw&s=10"
+                data-bs-metin="Ayvacık, doğal çevresi ve tarımıyla bilinen küçük bir ilçedir. Sakin yapısıyla Samsun'un köy ve doğa yaşamını yakından görmek isteyenlere uygundur.">İncele</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col" data-ad="19 Mayıs">
+          <div class="card h-100 border-danger">
+            <div class="ratio ratio-16x9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf96aqPg0HQDcto-c-KgdRulOcDfDNLk1TQ1vxNLIjNg&s=10" class="card-img-top object-fit-cover" alt="19 Mayıs"></div>
+            <div class="card-body">
+              <h5 class="card-title">19 Mayıs</h5>
+              <p class="card-text">Adını Kurtuluş Savaşı'nın başlangıç tarihinden alan, Karadeniz kıyısındaki ilçe.</p>
+              <p class="card-text"><small class="text-danger">Görülecek yer: Atatürk Anıtı</small></p>
+              <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#detay"
+                data-bs-ad="19 Mayıs" data-bs-grup="Diğer ilçe" data-bs-yer="Atatürk Anıtı" data-bs-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf96aqPg0HQDcto-c-KgdRulOcDfDNLk1TQ1vxNLIjNg&s=10g"
+                data-bs-metin="19 Mayıs ilçesi, adını Atatürk'ün Samsun'a çıkış tarihi olan 19 Mayıs 1919'dan alır. Karadeniz kıyısında yer alır ve Atatürk Anıtı ilçenin önemli simgelerindendir.">İncele</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col" data-ad="Salıpazarı">
+          <div class="card h-100 border-danger">
+            <div class="ratio ratio-16x9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsyL1uZ3R79czjuSvg_9HZDFH1HBgMswBG2hVF2ceahg&s=10" class="card-img-top object-fit-cover" alt="Salıpazarı"></div>
+            <div class="card-body">
+              <h5 class="card-title">Salıpazarı</h5>
+              <p class="card-text">Tarım ve hayvancılığın ön planda olduğu, doğayla iç içe bir ilçe.</p>
+              <p class="card-text"><small class="text-danger">Görülecek yer: Salıpazarı doğası</small></p>
+              <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#detay"
+                data-bs-ad="Salıpazarı" data-bs-grup="Diğer ilçe" data-bs-yer="Salıpazarı doğası" data-bs-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsyL1uZ3R79czjuSvg_9HZDFH1HBgMswBG2hVF2ceahg&s=10"
+                data-bs-metin="Salıpazarı, tarım ve hayvancılığın ön planda olduğu küçük bir ilçedir. Doğayla iç içe, sakin bir yaşamı vardır.">İncele</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col" data-ad="Yakakent">
+          <div class="card h-100 border-danger">
+            <div class="ratio ratio-16x9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpAS62DYXd9Fabdc7aqebuIwxDwtxExN2IfAHvlX2Gzg&s=10" class="card-img-top object-fit-cover" alt="Yakakent"></div>
+            <div class="card-body">
+              <h5 class="card-title">Yakakent</h5>
+              <p class="card-text">Samsun'un en batısında, sakin plajları ve balıkçılığıyla bilinen kıyı ilçesi.</p>
+              <p class="card-text"><small class="text-danger">Görülecek yer: Yakakent Sahili</small></p>
+              <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#detay"
+                data-bs-ad="Yakakent" data-bs-grup="Diğer ilçe" data-bs-yer="Yakakent Sahili" data-bs-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpAS62DYXd9Fabdc7aqebuIwxDwtxExN2IfAHvlX2Gzg&s=10"
+                data-bs-metin="Yakakent, Samsun'un en batısında, Karadeniz kıyısında yer alır. Sakin plajları ve balıkçılığıyla bilinen huzurlu bir kıyı ilçesidir.">İncele</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    
+    <section id="sss">
+      <h2 class="border-bottom border-danger pb-2 mb-4">Kısaca Samsun</h2>
+      <div class="accordion" id="sss-acc">
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#a1">Samsun'da kaç ilçe var?</button></h2>
+          <div id="a1" class="accordion-collapse collapse show" data-bs-parent="#sss-acc"><div class="accordion-body">17 ilçe vardır. Bunlardan dördü (Atakum, İlkadım, Canik, Tekkeköy) merkez ilçedir.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a2">Samsun neden önemli?</button></h2>
+          <div id="a2" class="accordion-collapse collapse" data-bs-parent="#sss-acc"><div class="accordion-body">Mustafa Kemal Atatürk, 19 Mayıs 1919'da Samsun'a çıkarak Kurtuluş Savaşı'nı başlatmıştır.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a3">Ne zaman gidilmeli?</button></h2>
+          <div id="a3" class="accordion-collapse collapse" data-bs-parent="#sss-acc"><div class="accordion-body">Deniz için yaz ayları, doğa ve yürüyüş için ilkbahar ile sonbahar uygundur.</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-top border-danger border-3 py-4 text-center text-white">
+    <small>Samsun İlçeleri Tanıtım · Ahmet Ali Aslan 2623 Atakum MTAL</small>
+  </footer>
+
+  
+  <div class="modal fade" id="detay" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-fullscreen">
+      <div class="modal-content">
+        <div class="modal-header border-danger">
+          <h1 class="modal-title fs-4 text-danger" id="m-baslik"></h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+        </div>
+        <div class="modal-body p-0">
+          <div class="ratio ratio-21x9"><img id="m-img" class="object-fit-cover" alt=""></div>
+          <div class="container py-4">
+            <div class="row g-4">
+              <div class="col-lg-8">
+                <h4 class="text-danger">İlçeyi Tanıyalım</h4>
+                <p id="m-metin" class="fs-5"></p>
+              </div>
+              <div class="col-lg-4">
+                <ul class="list-group">
+                  <li class="list-group-item"><b>Grup:</b> <span id="m-grup"></span></li>
+                  <li class="list-group-item"><b>Görülecek yer:</b> <span id="m-yer"></span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer justify-content-center border-danger">
+          <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Kapat</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    
+    const detay = document.getElementById('detay')
+    detay.addEventListener('show.bs.modal', event => {
+      const b = event.relatedTarget
+      document.getElementById('m-baslik').textContent = b.getAttribute('data-bs-ad')
+      document.getElementById('m-metin').textContent = b.getAttribute('data-bs-metin')
+      document.getElementById('m-grup').textContent = b.getAttribute('data-bs-grup')
+      document.getElementById('m-yer').textContent = b.getAttribute('data-bs-yer')
+      const img = document.getElementById('m-img')
+      img.src = b.getAttribute('data-bs-img')
+      img.alt = b.getAttribute('data-bs-ad')
+    })
+
+    
+    const sade = s => s.toLocaleLowerCase('tr').replace(/ı/g,'i').replace(/ç/g,'c').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ö/g,'o').replace(/ü/g,'u').trim()
+    document.getElementById('ara').addEventListener('input', e => {
+      const q = sade(e.target.value)
+      let toplam = 0
+      document.querySelectorAll('section .col[data-ad]').forEach(k => {
+        const eslesti = sade(k.dataset.ad).includes(q)
+        k.classList.toggle('d-none', !eslesti)
+        if (eslesti) toplam++
+      })
+      ;['merkez','diger'].forEach(id => {
+        const s = document.getElementById(id)
+        s.classList.toggle('d-none', !s.querySelector('.col:not(.d-none)'))
+      })
+      document.getElementById('sss').classList.toggle('d-none', q !== '')
+      document.getElementById('yok').classList.toggle('d-none', toplam > 0)
+    })
+  </script>
+</body>
+</html>
